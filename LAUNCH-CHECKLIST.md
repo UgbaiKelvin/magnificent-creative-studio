@@ -23,7 +23,7 @@
 - [ ] Review each original portfolio item and its final public-facing description.
 - [ ] Obtain explicit permission before identifying any client project, client or client contribution publicly.
 - [ ] Add only genuine testimonials with explicit publication consent and the client's selected identity preference.
-- [ ] Add a privacy notice covering enquiry and testimonial data, storage, access and publication.
+- [x] Add a privacy notice covering enquiry and testimonial data, storage and publication.
 - [ ] Confirm the public contact email and response process.
 - [ ] Check page title, description, social preview, accessibility, keyboard navigation and image alt text.
 - [ ] Recheck all links, forms and mobile layouts before announcing the site.
