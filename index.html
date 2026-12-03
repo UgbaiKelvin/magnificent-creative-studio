@@ -21,6 +21,7 @@
 .holiday-ribbon .holiday-message{font-size:11px;color:#fff4df}
 .holiday-ribbon strong{color:#f0cf8c}
 .holiday-ribbon .holiday-spark{font-size:16px;color:#f0cf8c}
+.holiday-overlay{position:absolute;z-index:1;pointer-events:none;top:-43px;left:0;width:100%;height:auto;display:block;opacity:1;filter:drop-shadow(0 5px 12px rgba(0,0,0,.18))}
 .hero{isolation:isolate;min-height:690px;background:radial-gradient(ellipse at 82% 32%,rgba(156,49,48,.18),transparent 38%),radial-gradient(ellipse at 84% 82%,rgba(34,103,65,.24),transparent 42%),linear-gradient(115deg,#171816 0%,#1b211b 58%,#20241d 100%)}
 .hero:before{border-color:rgba(210,177,112,.22);box-shadow:0 0 0 55px rgba(197,166,106,.035),0 0 0 110px rgba(197,166,106,.025)}
 .hero:after{color:rgba(197,166,106,.035)}
@@ -35,9 +36,9 @@
 .hero-art-caption{position:absolute;z-index:1;left:0;right:0;bottom:27px;text-align:center;color:#f5e5c5;font:italic 20px Georgia,serif;text-shadow:0 2px 12px #000}
 .hero-art-caption span{color:#d8b36f;font-size:14px;padding:0 8px}
 .hero .micro{color:#c1b9a7}
-@media(max-width:900px){.hero-holiday-art{right:-2%;width:42vw;opacity:.82}.hero-content{max-width:720px}}
-@media(max-width:760px){.hero{min-height:690px}.hero-holiday-art{right:-8%;top:63%;width:58vw;height:390px;opacity:.42}.hero-content{padding:76px 0}.hero-holiday-line{font-size:22px}.hero-season{font-size:9px;letter-spacing:.13em}}
-@media(max-width:480px){.holiday-ribbon{gap:7px;font-size:9px;letter-spacing:.04em}.holiday-ribbon .holiday-message{font-size:9px}.holiday-ribbon .holiday-dots{display:none}.hero-holiday-art{right:-18%;top:68%;width:76vw;height:340px;opacity:.34}.hero-season{padding:8px 10px}.hero-holiday-line{font-size:20px}}
+@media(max-width:900px){.holiday-overlay{width:115%;left:-7.5%;top:-42px}.hero-holiday-art{right:-2%;width:42vw;opacity:.82}.hero-content{max-width:720px}}
+@media(max-width:760px){.holiday-overlay{width:155%;left:-27.5%;top:-40px;opacity:.96}.hero{min-height:690px}.hero-holiday-art{right:-8%;top:63%;width:58vw;height:390px;opacity:.42}.hero-content{padding:76px 0}.hero-holiday-line{font-size:22px}.hero-season{font-size:9px;letter-spacing:.13em}}
+@media(max-width:480px){.holiday-overlay{width:185%;left:-42%;top:-38px;opacity:.9}.holiday-ribbon{gap:7px;font-size:9px;letter-spacing:.04em}.holiday-ribbon .holiday-message{font-size:9px}.holiday-ribbon .holiday-dots{display:none}.hero-holiday-art{right:-18%;top:68%;width:76vw;height:340px;opacity:.34}.hero-season{padding:8px 10px}.hero-holiday-line{font-size:20px}}
 /* Earlier seasonal ribbon base styles */
 .holiday-ribbon{position:relative;display:flex;align-items:center;justify-content:center;gap:12px;min-height:43px;padding:8px 18px;background:linear-gradient(90deg,#20342b 0%,#263b30 50%,#20342b 100%);border-bottom:1px solid rgba(197,166,106,.35);color:#eee7d8;text-align:center;font-size:10px;letter-spacing:.12em}
 .holiday-ribbon .holiday-spark{color:#d5b77b;font-size:13px}
@@ -93,6 +94,7 @@
 </div>
 <main id="home">
 <section class="hero">
+<img class="holiday-overlay" src="christmas-homepage-overlay.webp" alt="" aria-hidden="true" fetchpriority="high">
 <div class="hero-holiday-art" aria-hidden="true">
   <img src="https://images.unsplash.com/photo-1733164821686-8916f5f85e56?auto=format&amp;fit=crop&amp;fm=jpg&amp;ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDE0fHx8ZW58MHx8fHx8&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1200" alt="">
   <div class="hero-art-caption"><span>✦</span> A little Christmas magic <span>✦</span></div>
