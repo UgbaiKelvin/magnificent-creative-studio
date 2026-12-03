@@ -31,6 +31,8 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: .
+      # Each push creates a fresh Pages artifact; avoid rerunning a failed deploy attempt
+      # because retries can leave duplicate github-pages artifacts for deploy-pages.
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4
