@@ -21,25 +21,23 @@
 .holiday-ribbon .holiday-message{font-size:11px;color:#fff4df}
 .holiday-ribbon strong{color:#f0cf8c}
 .holiday-ribbon .holiday-spark{font-size:16px;color:#f0cf8c}
-.hero{isolation:isolate;min-height:690px;background:radial-gradient(ellipse at 78% 38%,rgba(170,76,64,.22),transparent 35%),radial-gradient(ellipse at 82% 78%,rgba(34,103,65,.27),transparent 40%),linear-gradient(115deg,#171816 0%,#1b211b 58%,#20241d 100%)}
+.hero{isolation:isolate;min-height:690px;background:radial-gradient(ellipse at 82% 32%,rgba(156,49,48,.18),transparent 38%),radial-gradient(ellipse at 84% 82%,rgba(34,103,65,.24),transparent 42%),linear-gradient(115deg,#171816 0%,#1b211b 58%,#20241d 100%)}
 .hero:before{border-color:rgba(210,177,112,.22);box-shadow:0 0 0 55px rgba(197,166,106,.035),0 0 0 110px rgba(197,166,106,.025)}
 .hero:after{color:rgba(197,166,106,.035)}
-.hero-content{max-width:790px}
-.hero-season{display:inline-flex;align-items:center;gap:10px;margin:0 0 22px;padding:9px 14px;border:1px solid rgba(214,177,112,.5);background:rgba(29,66,47,.72);color:#f0dfbd;font-size:10px;letter-spacing:.2em;text-transform:uppercase}
+.hero-content{max-width:790px;z-index:2}
+.hero-season{display:inline-flex;align-items:center;gap:10px;margin:0 0 22px;padding:9px 14px;border:1px solid rgba(214,177,112,.5);background:rgba(29,66,47,.78);color:#f0dfbd;font-size:10px;letter-spacing:.2em;text-transform:uppercase}
 .hero-season .season-star{color:#e2bd76;font-size:15px}
 .hero-season .season-dot{width:6px;height:6px;border-radius:50%;background:#b86a60;box-shadow:0 0 12px rgba(184,106,96,.8)}
-.hero-holiday-line{margin:0 0 15px;color:#d6bd8c;font:italic 25px/1.25 Georgia,serif;letter-spacing:.01em}
-.hero-holiday-art{position:absolute;z-index:0;right:5.5%;top:50%;width:min(36vw,440px);transform:translateY(-45%);pointer-events:none;filter:drop-shadow(0 18px 35px rgba(0,0,0,.22))}
-.hero-holiday-art svg{display:block;width:100%;height:auto;overflow:visible}
-.hero-holiday-art .glow{filter:drop-shadow(0 0 8px rgba(240,196,112,.85))}
-.hero-holiday-art .snow{animation:holiday-twinkle 3.5s ease-in-out infinite alternate}
-.hero-holiday-art .snow:nth-of-type(2n){animation-delay:1.4s}
-@keyframes holiday-twinkle{from{opacity:.25}to{opacity:.95}}
+.hero-holiday-line{margin:0 0 15px;color:#e0c58e;font:italic 25px/1.25 Georgia,serif;letter-spacing:.01em}
+.hero-holiday-art{position:absolute;z-index:1;right:4.5%;top:50%;width:min(39vw,480px);height:min(540px,76%);transform:translateY(-47%);pointer-events:none;border:1px solid rgba(214,177,112,.35);border-radius:48% 48% 8px 8px;overflow:hidden;box-shadow:0 22px 65px rgba(0,0,0,.38),0 0 45px rgba(190,137,72,.12)}
+.hero-holiday-art:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,20,15,.05) 35%,rgba(13,20,15,.76) 100%),linear-gradient(90deg,rgba(13,20,15,.1),transparent 30%,rgba(13,20,15,.06));}
+.hero-holiday-art img{display:block;width:100%;height:100%;object-fit:cover;object-position:center;filter:saturate(1.13) contrast(1.04)}
+.hero-art-caption{position:absolute;z-index:1;left:0;right:0;bottom:27px;text-align:center;color:#f5e5c5;font:italic 20px Georgia,serif;text-shadow:0 2px 12px #000}
+.hero-art-caption span{color:#d8b36f;font-size:14px;padding:0 8px}
 .hero .micro{color:#c1b9a7}
-@media(max-width:900px){.hero-holiday-art{right:-2%;width:39vw;opacity:.65}.hero-content{max-width:720px}}
-@media(max-width:760px){.hero{min-height:660px}.hero-holiday-art{right:-8%;top:64%;width:58vw;opacity:.34}.hero-content{padding:76px 0}.hero-holiday-line{font-size:22px}.hero-season{font-size:9px;letter-spacing:.13em}}
-@media(max-width:480px){.holiday-ribbon{gap:7px;font-size:9px;letter-spacing:.04em}.holiday-ribbon .holiday-message{font-size:9px}.holiday-ribbon .holiday-dots{display:none}.hero-holiday-art{right:-17%;top:67%;width:68vw;opacity:.25}.hero-season{padding:8px 10px}.hero-holiday-line{font-size:20px}}
-
+@media(max-width:900px){.hero-holiday-art{right:-2%;width:42vw;opacity:.82}.hero-content{max-width:720px}}
+@media(max-width:760px){.hero{min-height:690px}.hero-holiday-art{right:-8%;top:63%;width:58vw;height:390px;opacity:.42}.hero-content{padding:76px 0}.hero-holiday-line{font-size:22px}.hero-season{font-size:9px;letter-spacing:.13em}}
+@media(max-width:480px){.holiday-ribbon{gap:7px;font-size:9px;letter-spacing:.04em}.holiday-ribbon .holiday-message{font-size:9px}.holiday-ribbon .holiday-dots{display:none}.hero-holiday-art{right:-18%;top:68%;width:76vw;height:340px;opacity:.34}.hero-season{padding:8px 10px}.hero-holiday-line{font-size:20px}}
 /* Earlier seasonal ribbon base styles */
 .holiday-ribbon{position:relative;display:flex;align-items:center;justify-content:center;gap:12px;min-height:43px;padding:8px 18px;background:linear-gradient(90deg,#20342b 0%,#263b30 50%,#20342b 100%);border-bottom:1px solid rgba(197,166,106,.35);color:#eee7d8;text-align:center;font-size:10px;letter-spacing:.12em}
 .holiday-ribbon .holiday-spark{color:#d5b77b;font-size:13px}
@@ -71,30 +69,8 @@
 <main id="home">
 <section class="hero">
 <div class="hero-holiday-art" aria-hidden="true">
-<svg viewBox="0 0 440 520" role="presentation" xmlns="http://www.w3.org/2000/svg">
-<defs>
- <radialGradient id="treeHalo"><stop offset="0" stop-color="#d8b36f" stop-opacity=".23"/><stop offset="1" stop-color="#d8b36f" stop-opacity="0"/></radialGradient>
- <linearGradient id="evergreen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#456c4b"/><stop offset=".55" stop-color="#234a35"/><stop offset="1" stop-color="#142d22"/></linearGradient>
- <linearGradient id="goldGift" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e2c17d"/><stop offset="1" stop-color="#a77b3d"/></linearGradient>
-</defs>
-<circle cx="230" cy="255" r="210" fill="url(#treeHalo)"/>
-<g fill="#f0d49b" opacity=".85">
- <circle class="snow" cx="55" cy="102" r="2.5"/><circle class="snow" cx="365" cy="76" r="2"/><circle class="snow" cx="390" cy="238" r="3"/><circle class="snow" cx="52" cy="320" r="2"/><circle class="snow" cx="342" cy="420" r="2.5"/><circle class="snow" cx="112" cy="450" r="2"/>
-</g>
-<path d="M220 43 L229 64 L252 66 L235 81 L240 104 L220 92 L200 104 L205 81 L188 66 L211 64 Z" fill="#e6c27d" stroke="#f5dfad" stroke-width="2" class="glow"/>
-<path d="M220 95 L146 205 L180 196 L112 293 L158 282 L78 390 Q220 420 362 390 L282 282 L328 293 L260 196 L294 205 Z" fill="url(#evergreen)" stroke="#71906b" stroke-opacity=".55" stroke-width="2"/>
-<path d="M220 112 L164 202 M220 112 L277 202 M220 176 L130 294 M220 176 L310 294 M220 244 L100 386 M220 244 L340 386" stroke="#8da47a" stroke-opacity=".28" stroke-width="3" fill="none"/>
-<path d="M204 392 L204 456 L236 456 L236 392" fill="#79543a"/>
-<path d="M160 172 Q220 205 280 172 M130 267 Q220 310 310 267 M98 354 Q220 403 342 354" stroke="#d7b875" stroke-width="3" fill="none" opacity=".85"/>
-<g stroke="#f3dca7" stroke-width="1.5">
- <circle cx="184" cy="190" r="11" fill="#a9504e" class="glow"/><circle cx="253" cy="224" r="10" fill="#d6b46f" class="glow"/><circle cx="204" cy="279" r="12" fill="#a9504e" class="glow"/><circle cx="285" cy="306" r="11" fill="#d6b46f" class="glow"/><circle cx="152" cy="337" r="10" fill="#a9504e" class="glow"/><circle cx="235" cy="365" r="12" fill="#d6b46f" class="glow"/><circle cx="318" cy="365" r="9" fill="#a9504e" class="glow"/>
-</g>
-<g>
- <path d="M82 415 L156 415 L156 477 L82 477 Z" fill="url(#goldGift)" stroke="#f0d49b" stroke-width="2"/><path d="M114 415 V477 M82 437 H156" stroke="#f8e7c0" stroke-width="8"/><path d="M113 415 C80 395 90 382 106 392 C117 399 114 415 114 415 C116 396 137 384 144 397 C151 411 114 415 114 415Z" fill="none" stroke="#f0d49b" stroke-width="5"/>
- <path d="M283 426 L357 426 L357 488 L283 488 Z" fill="#9c4e49" stroke="#e3b98a" stroke-width="2"/><path d="M320 426 V488 M283 449 H357" stroke="#e8c17b" stroke-width="8"/><path d="M320 426 C288 404 300 393 313 402 C323 408 320 426 320 426 C323 407 344 395 351 408 C358 421 320 426 320 426Z" fill="none" stroke="#e8c17b" stroke-width="5"/>
-</g>
-<ellipse cx="220" cy="493" rx="174" ry="12" fill="#d8b36f" opacity=".13"/>
-</svg>
+  <img src="https://images.unsplash.com/photo-1733164821686-8916f5f85e56?auto=format&amp;fit=crop&amp;fm=jpg&amp;ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDE0fHx8ZW58MHx8fHx8&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1200" alt="">
+  <div class="hero-art-caption"><span>✦</span> A little Christmas magic <span>✦</span></div>
 </div>
 <div class="wrap"><div class="hero-content">
 <div class="hero-season"><span class="season-dot"></span><span class="season-star">✦</span> A season of stories, warmth &amp; wonder <span class="season-star">✦</span></div>
