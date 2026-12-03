@@ -14,7 +14,20 @@
 @media(max-width:900px){.links{gap:12px}.links a{font-size:10px}.navcta{padding:10px 12px}.work-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:760px){.nav{position:relative;flex-wrap:wrap}.menu-toggle{display:flex;flex-direction:column;justify-content:center;gap:5px;width:42px;height:42px;padding:9px;border:1px solid var(--gold);background:transparent;color:var(--paper);cursor:pointer}.menu-toggle span{display:block;width:100%;height:1px;background:var(--gold);transition:transform .2s,opacity .2s}.menu-toggle[aria-expanded="true"] span:first-child{transform:translateY(6px) rotate(45deg)}.menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}.menu-toggle[aria-expanded="true"] span:last-child{transform:translateY(-6px) rotate(-45deg)}.links{display:none;position:absolute;top:100%;left:0;right:0;z-index:30;flex-direction:column;align-items:stretch;gap:0;padding:8px 16px;background:#20211d;border:1px solid var(--line);box-shadow:0 14px 28px rgba(0,0,0,.28)}.links.open{display:flex}.links a{padding:13px 4px;font-size:12px;border-bottom:1px solid var(--line)}.links a:last-child{border-bottom:0}.hero{min-height:580px}.hero:before{right:-320px}.hero:after{right:-75px;font-size:330px}.section{padding:76px 0}.section-head,.cta-inner{display:block}.section-intro{margin-top:18px}.about-grid{grid-template-columns:1fr;gap:20px}.founder{grid-template-columns:70px 1fr;padding:20px;gap:16px}.founder-mark{width:65px;height:65px;font-size:34px}.principles,.services,.faq-list{grid-template-columns:1fr}.work-grid{grid-template-columns:1fr}.work-card{min-height:205px}.process{grid-template-columns:repeat(2,1fr)}.cta-band .btn{margin-top:18px}.footer-inner{align-items:flex-start;flex-direction:column}.micro{margin-top:42px}.form-shell{padding:20px}}
 @media(max-width:420px){.wrap{width:min(100% - 32px,1160px)}.nav{min-height:70px}.brand strong{font-size:10px}.hero h1{font-size:56px}.process{grid-template-columns:1fr}.founder{grid-template-columns:65px 1fr;padding:18px;gap:14px}.founder-mark{display:grid;width:65px;height:65px}.founder-photo{width:65px;height:65px}}
-.work-card .work-cover{width:100%;max-width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;display:block;overflow:hidden}.work-card h3{max-width:100%;overflow-wrap:anywhere;word-break:normal;line-height:1.12}.work-card .work-cover{display:block;width:100%;height:auto;aspect-ratio:auto;object-fit:initial;background:transparent;border-bottom:1px solid var(--line)}.work-card .work-cover-landscape{height:auto;aspect-ratio:auto;object-fit:initial}</style>
+.work-card .work-cover{width:100%;max-width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;display:block;overflow:hidden}.work-card h3{max-width:100%;overflow-wrap:anywhere;word-break:normal;line-height:1.12}.work-card .work-cover{display:block;width:100%;height:auto;aspect-ratio:auto;object-fit:initial;background:transparent;border-bottom:1px solid var(--line)}.work-card .work-cover-landscape{height:auto;aspect-ratio:auto;object-fit:initial}
+/* Seasonal Christmas details — warm, restrained and temporary */
+.holiday-ribbon{position:relative;display:flex;align-items:center;justify-content:center;gap:12px;min-height:43px;padding:8px 18px;background:linear-gradient(90deg,#20342b 0%,#263b30 50%,#20342b 100%);border-bottom:1px solid rgba(197,166,106,.35);color:#eee7d8;text-align:center;font-size:10px;letter-spacing:.12em}
+.holiday-ribbon .holiday-spark{color:#d5b77b;font-size:13px}
+.holiday-ribbon .holiday-message{color:#e9dfca}
+.holiday-ribbon strong{color:#d9bd83;font-weight:600}
+.holiday-ribbon .holiday-dots{display:flex;gap:6px;align-items:center}
+.holiday-ribbon .holiday-dots i{display:block;width:6px;height:6px;border-radius:50%;background:#c5a66a;box-shadow:0 0 9px rgba(197,166,106,.5)}
+.holiday-ribbon .holiday-dots i:nth-child(2){background:#a95c5b;box-shadow:0 0 9px rgba(169,92,91,.45)}
+.holiday-ribbon .holiday-dots i:nth-child(3){background:#91a58d;box-shadow:0 0 9px rgba(145,165,141,.45)}
+.hero{background-image:radial-gradient(ellipse at 82% 18%,rgba(132,76,65,.12),transparent 34%),radial-gradient(ellipse at 70% 82%,rgba(54,91,68,.13),transparent 36%)}
+.hero .eyebrow:before{content:"✦";display:inline-block;margin-right:9px;color:#b87970;font-size:12px}
+@media(max-width:600px){.holiday-ribbon{gap:8px;min-height:42px;font-size:9px;letter-spacing:.06em;padding:8px 12px}.holiday-ribbon .holiday-dots{gap:4px}.holiday-ribbon .holiday-dots i{width:5px;height:5px}}
+</style>
 </head>
 <body>
 <header class="topbar"><div class="wrap nav">
@@ -23,6 +36,13 @@
 <a class="navcta" href="#contact">Start a Project ↗</a>
 <button class="menu-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false" aria-label="Open navigation menu"><span></span><span></span><span></span></button>
 </div></header>
+<div class="holiday-ribbon" role="note" aria-label="Christmas season greeting">
+  <span class="holiday-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+  <span class="holiday-spark" aria-hidden="true">✦</span>
+  <span class="holiday-message"><strong>Season's greetings</strong> — wishing you a thoughtful, joyful Christmas season.</span>
+  <span class="holiday-spark" aria-hidden="true">✦</span>
+  <span class="holiday-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+</div>
 <main id="home">
 <section class="hero"><div class="wrap"><div class="hero-content">
 <div class="eyebrow">A collaborative creative agency</div>
