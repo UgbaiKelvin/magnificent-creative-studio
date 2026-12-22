@@ -156,7 +156,82 @@
     <div class="form-shell">
       <h3 class="form-heading">Book a Project Consultation</h3>
       <p class="form-copy">No pressure and no obligation. This is a booking request, not an instant confirmed appointment. Our team will contact you after reviewing your preferred date and time.</p>
-      <iframe src="https://webtzm.app/f/c982324" title="Magnificent Creative Studio project consultation request form" loading="lazy" style="display:block;width:100%;min-height:1100px;border:0;background:#f4f1e9" allow="clipboard-write"></iframe>
+      <style data-wtzm-gate>@layer webtzm-gate{:where([data-webtzm-form]){position:var(--wtzm-gate-at,relative);min-block-size:var(--wtzm-gate-size,calc(var(--wtzm-rows,4)*96px + 64px));animation:var(--wtzm-gate,wtzm-gate 6s step-end)}:where([data-webtzm-form])::before{content:var(--wtzm-gate-fill,"");position:absolute;inset:0;visibility:visible;pointer-events:none;background:linear-gradient(rgb(127 127 127/.2) 0 14px,transparent 0) 0 0/40% 96px repeat-y,linear-gradient(transparent 24px,rgb(127 127 127/.13) 0 68px,transparent 0) 0 0/100% 96px repeat-y;animation:wtzm-gate-pulse 1.2s ease-in-out infinite alternate,wtzm-gate-end 0s 6s forwards}}@keyframes wtzm-gate{from,to{visibility:hidden}}@keyframes wtzm-gate-pulse{from{opacity:.45}}@keyframes wtzm-gate-end{to{visibility:hidden}}@media (prefers-reduced-motion:reduce){@layer webtzm-gate{:where([data-webtzm-form])::before{animation:wtzm-gate-end 0s 6s forwards}}}[data-webtzm-form="frm_c23503bcf4ae48b9bbf1788f5f7701fa"]{--wtzm-rows:10}</style>
+<form class="wtzm-form" action="https://webtzm.com/submit" method="post" data-webtzm-form="frm_c23503bcf4ae48b9bbf1788f5f7701fa" data-wtzm-enhancement="client" data-wtzm-format-events="submit" data-wtzm-validation-style="red" data-wtzm-block-invalid="true" data-wtzm-validation-messages="true" data-wtzm-status-feedback="true" data-wtzm-lock-submit="true" data-wtzm-text-trim="true" data-wtzm-text-clean="true" data-wtzm-text-truncate="false" data-wtzm-text-max-chars="50000" data-wtzm-capture-referrer="false" data-wtzm-capture-utm="false" data-wtzm-capture-locale="false" data-wtzm-timestamp-zone="UTC">
+  <input type="hidden" name="_webtzm_form" value="frm_c23503bcf4ae48b9bbf1788f5f7701fa">
+  <input type="hidden" name="_webtzm_rev" value="80d2da4bd275">
+  <div data-wtzm-field="full_name">
+    <label for="full_name">Your full name <span class="wtzm-required" aria-hidden="true">*</span></label>
+    <input id="full_name" type="text" name="full_name" placeholder="Enter your name" required>
+  </div>
+  <div data-wtzm-field="email">
+    <label for="email">Email address <span class="wtzm-required" aria-hidden="true">*</span></label>
+    <input id="email" type="email" name="email" placeholder="you@example.com" required>
+  </div>
+  <div data-wtzm-field="company">
+    <label for="company">Company or organisation (optional)</label>
+    <input id="company" type="text" name="company">
+  </div>
+  <div data-wtzm-field="service">
+    <label for="service">What would you like to discuss? <span class="wtzm-required" aria-hidden="true">*</span></label>
+    <select id="service" name="service" required>
+      <option value="">Choose one</option>
+      <option value="Writing and editing">Writing and editing</option>
+      <option value="Film and TV development">Film and TV development</option>
+      <option value="Script coverage and feedback">Script coverage and feedback</option>
+      <option value="Research and documentary scripting">Research and documentary scripting</option>
+      <option value="Books and publishing">Books and publishing</option>
+      <option value="Graphic and presentation design">Graphic and presentation design</option>
+      <option value="Research and business support">Research and business support</option>
+      <option value="Something else">Something else</option>
+    </select>
+  </div>
+  <div data-wtzm-field="preferred_date">
+    <label for="preferred_date">Preferred consultation date <span class="wtzm-required" aria-hidden="true">*</span></label>
+    <p class="wtzm-field-help" id="preferred_date-help">Please choose a date at least one working day from today.</p>
+    <input id="preferred_date" type="date" name="preferred_date" aria-describedby="preferred_date-help" required>
+  </div>
+  <div data-wtzm-field="preferred_time">
+    <label for="preferred_time">Preferred time (West Africa Time, WAT) <span class="wtzm-required" aria-hidden="true">*</span></label>
+    <select id="preferred_time" name="preferred_time" required>
+      <option value="">Choose one</option>
+      <option value="9:00 AM – 11:00 AM">9:00 AM – 11:00 AM</option>
+      <option value="11:00 AM – 1:00 PM">11:00 AM – 1:00 PM</option>
+      <option value="1:00 PM – 3:00 PM">1:00 PM – 3:00 PM</option>
+      <option value="3:00 PM – 5:00 PM">3:00 PM – 5:00 PM</option>
+      <option value="Flexible">Flexible</option>
+    </select>
+  </div>
+  <div data-wtzm-field="communication_method">
+    <fieldset>
+      <legend>How would you prefer us to communicate? <span class="wtzm-required" aria-hidden="true">*</span></legend>
+      <div class="wtzm-choice-grid">
+        <label class="wtzm-choice"><input type="radio" name="communication_method" value="WhatsApp messages" required><span>WhatsApp messages</span></label>
+        <label class="wtzm-choice"><input type="radio" name="communication_method" value="Email" required><span>Email</span></label>
+        <label class="wtzm-choice"><input type="radio" name="communication_method" value="Google Meet or Zoom (only if needed)" required><span>Google Meet or Zoom (only if needed)</span></label>
+      </div>
+    </fieldset>
+  </div>
+  <div data-wtzm-field="contact_detail">
+    <label for="contact_detail">WhatsApp number or preferred contact detail</label>
+    <p class="wtzm-field-help" id="contact_detail-help">Add this if you selected WhatsApp or would like us to contact you another way.</p>
+    <input id="contact_detail" type="text" name="contact_detail" aria-describedby="contact_detail-help">
+  </div>
+  <div data-wtzm-field="project_summary">
+    <label for="project_summary">Briefly tell us about your project <span class="wtzm-required" aria-hidden="true">*</span></label>
+    <textarea id="project_summary" name="project_summary" rows="4" placeholder="What are you working on, and what would you like us to help you achieve?" maxlength="3000" required></textarea>
+  </div>
+  <div data-wtzm-field="additional_notes">
+    <label for="additional_notes">Anything else we should know? (optional)</label>
+    <textarea id="additional_notes" name="additional_notes" rows="4" maxlength="1500"></textarea>
+  </div>
+  <p data-wtzm-send-status role="status" aria-live="polite"></p>
+  <button class="wtzm-submit" type="submit">Request consultation</button>
+</form>
+  <link rel="stylesheet" href="https://webtzm.com/assets/styles/public-form.css?v=cb5911e60276">
+  <link rel="stylesheet" href="https://webtzm.com/assets/styles/embed-files.css?v=8ee062bbda68">
+  <script src="https://webtzm.com/assets/enhance-files.js?v=c31bfe982662" defer></script>
+  <script src="https://webtzm.com/assets/enhance.js?v=0d6cda106056" defer></script>
       <p class="form-privacy">Prefer to open the form separately? <a href="https://webtzm.app/f/c982324" target="_blank" rel="noopener" style="color:#8b6c34;text-decoration:underline">Open the consultation form</a>.</p>
     </div>
   </div>
